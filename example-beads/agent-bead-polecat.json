@@ -1,0 +1,15 @@
+{
+  "id": "gt-gastown-polecat-Toast",
+  "issue_type": "agent",
+  "title": "Polecat Agent: Toast",
+  "description": "role_type: polecat\nrig: gastown\nagent_state: working\nhook_bead: gt-gastown-123\nrole_bead: role-polecat\ncleanup_status: has_uncommitted\n\nEphemeral worker for issue gt-gastown-123\nSpawned: 2026-01-06T10:30:00Z\nBranch: polecat/Toast-20260106-103000",
+  "status": "in_progress",
+  "assignee": "gastown/Toast",
+  "created_at": "2026-01-06T10:30:00Z",
+  "updated_at": "2026-01-06T10:45:00Z",
+  "labels": ["agent", "ephemeral"],
+  "hook_bead": "gt-gastown-123",
+  "agent_state": "working",
+  "role_bead": "role-polecat",
+  "cleanup_status": "has_uncommitted"
+}

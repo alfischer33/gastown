@@ -1,0 +1,19 @@
+{
+  "id": "gt-gastown-123",
+  "issue_type": "issue",
+  "title": "Fix authentication bug in login handler",
+  "description": "## Problem\nJWT token validation is failing when tokens expire, causing 500 errors instead of proper 401 responses.\n\n## Impact\nUsers see server errors instead of being prompted to re-login.\n\n## Acceptance Criteria\n- [ ] Expired tokens return 401 status\n- [ ] Error handling is clear and informative\n- [ ] Unit tests cover token expiration cases",
+  "status": "in_progress",
+  "assignee": "gastown/Toast",
+  "created_at": "2026-01-06T09:00:00Z",
+  "updated_at": "2026-01-06T10:30:00Z",
+  "priority": 2,
+  "labels": ["bug", "auth", "priority:high"],
+  "comments": [
+    {
+      "author": "gastown/witness",
+      "created_at": "2026-01-06T10:30:00Z",
+      "body": "Assigned to polecat Toast for investigation"
+    }
+  ]
+}

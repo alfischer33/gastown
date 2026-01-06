@@ -1,0 +1,13 @@
+{
+  "id": "msg-notify456",
+  "issue_type": "message",
+  "title": "Work completed: gt-gastown-123",
+  "description": "I've completed the authentication bug fix.\n\nChanges made:\n- Updated JWT validation in auth middleware\n- Added proper error handling for expired tokens\n- Added unit tests for token validation\n\nBranch: polecat/Toast-20260106-103000\nReady for merge review.",
+  "status": "open",
+  "assignee": "gastown/witness",
+  "created_at": "2026-01-06T11:00:00Z",
+  "updated_at": "2026-01-06T11:00:00Z",
+  "priority": 1,
+  "labels": ["from:gastown/Toast", "thread:task-123", "type:notification", "cc:gastown/witness"],
+  "ephemeral": false
+}

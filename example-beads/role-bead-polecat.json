@@ -1,0 +1,26 @@
+{
+  "id": "role-polecat",
+  "issue_type": "role",
+  "title": "Polecat Role Configuration",
+  "description": "Configuration for ephemeral worker agents (polecats)\n\nBehavior:\n- Spawned on-demand for specific tasks\n- Run in git worktrees for isolation\n- Auto-cleanup when done\n- Report cleanup_status before deletion",
+  "status": "open",
+  "config": {
+    "session_pattern": "gt-{rig}-{name}",
+    "work_dir_pattern": "{town_root}/{rig}/polecats/{name}",
+    "start_command": "exec claude --dangerously-disable-permissions-sandbox",
+    "needs_pre_sync": true,
+    "env_vars": {
+      "GT_ROLE": "{rig}/polecats/{name}",
+      "BD_ACTOR": "{rig}/polecats/{name}",
+      "BEADS_DIR": "{town_root}/{rig}/mayor/rig/.beads"
+    },
+    "lifecycle": {
+      "startup_nudge": "Check your mail and resume from predecessor if you have one",
+      "propulsion_nudge": "You have work on your hook. Execute it now.",
+      "max_idle_time": "30m",
+      "cleanup_on_done": true
+    }
+  },
+  "created_at": "2026-01-05T08:00:00Z",
+  "updated_at": "2026-01-05T08:00:00Z"
+}

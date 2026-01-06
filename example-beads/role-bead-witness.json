@@ -1,0 +1,26 @@
+{
+  "id": "role-witness",
+  "issue_type": "role",
+  "title": "Witness Role Configuration",
+  "description": "Configuration for rig monitoring agents (witnesses)\n\nBehavior:\n- One per rig\n- Monitors polecat health and progress\n- Handles work assignment\n- Performs cleanup",
+  "status": "open",
+  "config": {
+    "session_pattern": "gt-{rig}-witness",
+    "work_dir_pattern": "{town_root}/{rig}",
+    "start_command": "exec claude --dangerously-disable-permissions-sandbox",
+    "needs_pre_sync": false,
+    "env_vars": {
+      "GT_ROLE": "{rig}/witness",
+      "BD_ACTOR": "{rig}/witness",
+      "BEADS_DIR": "{town_root}/{rig}/mayor/rig/.beads"
+    },
+    "lifecycle": {
+      "startup_nudge": "Check for GUPP violations and orphaned work",
+      "propulsion_nudge": "Monitor your polecats and handle any issues",
+      "heartbeat_interval": "5m",
+      "is_persistent": true
+    }
+  },
+  "created_at": "2026-01-05T08:00:00Z",
+  "updated_at": "2026-01-05T08:00:00Z"
+}

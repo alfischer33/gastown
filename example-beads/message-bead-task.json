@@ -1,0 +1,13 @@
+{
+  "id": "msg-abc123",
+  "issue_type": "message",
+  "title": "TASK: Fix authentication bug in login handler",
+  "description": "The login handler is not properly validating JWT tokens.\n\nSteps to reproduce:\n1. Login with valid credentials\n2. Wait for token to expire\n3. Try to access protected route\n4. Expected: 401 error\n5. Actual: 500 server error\n\nPlease fix the token validation logic.",
+  "status": "open",
+  "assignee": "gastown/Toast",
+  "created_at": "2026-01-06T10:30:00Z",
+  "updated_at": "2026-01-06T10:30:00Z",
+  "priority": 2,
+  "labels": ["from:gastown/witness", "thread:task-123", "type:task"],
+  "ephemeral": false
+}
